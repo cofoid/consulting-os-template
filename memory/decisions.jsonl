@@ -1,0 +1,1 @@
+{"_schema": "decision", "_version": "1.3", "_description": "Key decisions with reasoning, context, and outcomes. Append new entries as decisions are made.", "_required": ["id", "date", "context", "options_considered", "decision", "reasoning", "expected_outcome", "actual_outcome", "status"], "_optional": ["plan_path", "files_affected"]}

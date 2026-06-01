@@ -1,0 +1,38 @@
+# Relationship tiers — Dunbar-inspired prioritization framework
+# Tier assignment lives on contact records (tier field), not here.
+# This file defines cadence expectations and health scoring thresholds per tier.
+
+inner_circle:
+  description: "Active clients, close collaborators, key referral partners"
+  target_size: "5-10"
+  cadence: weekly
+  decay_rate: 0.1        # health drops to 50% after ~7 days without contact
+  health_threshold: 0.4   # flag when health drops below this
+
+key:
+  description: "Important relationships — mentors, active prospects, regular collaborators"
+  target_size: "15-20"
+  cadence: biweekly
+  decay_rate: 0.023       # health drops to 50% after ~30 days
+  health_threshold: 0.4
+
+active:
+  description: "Industry contacts, past clients, warm connections"
+  target_size: "50-75"
+  cadence: quarterly
+  decay_rate: 0.0077      # health drops to 50% after ~90 days
+  health_threshold: 0.4
+
+extended:
+  description: "Conference contacts, LinkedIn connections, casual acquaintances"
+  target_size: "150+"
+  cadence: semiannual
+  decay_rate: 0.004       # health drops to 50% after ~180 days
+  health_threshold: 0.3
+
+archive:
+  description: "No active maintenance — searchable for re-engagement"
+  target_size: "unlimited"
+  cadence: none
+  decay_rate: 0            # no scoring
+  health_threshold: 0

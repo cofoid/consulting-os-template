@@ -1,0 +1,39 @@
+# Python
+agents/scripts/.venv/
+__pycache__/
+*.pyc
+
+# Editor / OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+Icon?
+
+# Office lock files / OneDrive metadata
+~$*
+.tmp.driveupload/
+
+# Local-only Claude settings
+.claude/settings.local.json
+
+# Session-transfer scratch (lives in ~/.claude/plans/, not this repo)
+# Documented for intent — no-op in practice.
+
+# Outlook export artifacts
+*.pst
+*.msg
+*.eml
+
+# Teams transcript downloads (vtt is plain text but excluded here as raw export)
+*.vtt
+Meeting in *.txt
+Transcript - *.docx
+
+# Agency inbound binaries — drop into client/workspace/inbox/ are gitignored,
+# but keep plaintext-converted versions tracked.
+client/workspace/inbox/*
+!client/workspace/inbox/*.md
+!client/workspace/inbox/*.txt
+
+# Staging file the vending script writes outside the repo
+/tmp/{client}-contacts-preview.jsonl

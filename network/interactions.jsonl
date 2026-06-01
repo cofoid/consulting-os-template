@@ -1,0 +1,1 @@
+{"_schema": "interaction", "_version": "1.2", "_description": "Interaction log tracking meetings, emails, and touchpoints. Fields source/follow_up_id/creates_follow_up are optional (added v1.1).", "_required": ["id", "contact_id", "date", "type", "context", "follow_up", "status"], "_optional": ["source", "follow_up_id"]}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  TEMPLATE launchd job. Before `launchctl load`, replace the two markers below:
+    __ABS_REPO_PATH__  -> absolute path to your clone (e.g. /Users/jane/consulting-os)
+    __HOME__           -> your home directory   (e.g. /Users/jane)
+  See SETUP.md § "Scheduled syncs (optional)" for the one-liner that does this.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.consulting-os.sync-calendar</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__ABS_REPO_PATH__/agents/scripts/.venv/bin/python3</string>
+        <string>__ABS_REPO_PATH__/agents/scripts/sync_calendar.py</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>3600</integer>
+    <key>StandardOutPath</key>
+    <string>__HOME__/Library/Logs/consulting-os-sync/calendar.log</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/Library/Logs/consulting-os-sync/calendar.log</string>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>TimeOut</key>
+    <integer>120</integer>
+</dict>
+</plist>

@@ -1,0 +1,58 @@
+# Triage exclusion patterns for inbox-triage queue.
+#
+# Used by agents/scripts/triage_preflight.py to skip messages at intake
+# (before they enter operations/triage-queue.jsonl). Edit this file directly
+# to add or remove exclusion categories. Set `enabled: false` to disable a
+# category without deleting its patterns.
+#
+# Two layers of exclusion:
+#   gmail_labels  — Gmail category labels to skip. Applied if any listed label
+#                   is on the message's labelIds list.
+#   categories    — Named pattern groups matched against the sender email
+#                   (lowercased). Each pattern is a Python regex (re.search).
+#                   Applied AFTER gmail_labels.
+#
+# Reload: changes take effect on the next triage_preflight.py run.
+#
+# ---------------------------------------------------------------------------
+# SETUP PROMPT
+# ---------------------------------------------------------------------------
+# To populate this for a specific person, an agent can ask:
+#   "What kinds of email should never reach my triage queue? Common buckets:
+#    promotions/newsletters, automated receipts, kids' school senders, church or
+#    community groups, specific high-volume no-reply addresses. For each bucket,
+#    give me the sender domains or substrings to match." Then turn each answer
+#    into a category below with a short description and a list of regex patterns.
+# The patterns below are PLACEHOLDER EXAMPLES — replace them with your own.
+# ---------------------------------------------------------------------------
+
+gmail_labels:
+  enabled: true
+  skip:
+    - CATEGORY_PROMOTIONS    # marketing, newsletters, deals
+    - CATEGORY_UPDATES       # receipts, system notifications, calendar emails
+    # CATEGORY_SOCIAL is intentionally NOT listed — LinkedIn/social signals
+    # can close follow-ups and should reach the triage queue.
+
+categories:
+
+  schools:
+    enabled: true
+    description: Children's schools and school district senders
+    patterns:
+      - "@example-school\\.org$"
+      - "@example-district\\.org$"
+      - "schoolnamekeyword"
+
+  church:
+    enabled: true
+    description: Church or community-group communications
+    patterns: []
+    # Add patterns as senders surface in triage. Example:
+    #   - "@example-church\\.org$"
+
+  # Add new categories below. Schema:
+  #   {category_key}:
+  #     enabled: true|false
+  #     description: short human-readable purpose
+  #     patterns: [list of regex strings matched against sender email lowercased]

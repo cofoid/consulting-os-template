@@ -1,0 +1,1 @@
+{"_schema": "trip", "_version": "1.0", "_description": "Confirmed business mileage trips. Append-only; one trip per line. Distances resolved from locations.yaml cache.", "_required": ["date", "origin", "destination", "miles"], "_optional": ["client", "purpose", "round_trip"]}

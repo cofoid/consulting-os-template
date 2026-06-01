@@ -1,0 +1,3 @@
+# Full plan files (the reasoning behind logged decisions) land here as
+# YYYY-MM-DD-short-name.md. memory/decisions.jsonl indexes them via plan_path.
+# See AGENT.md §5 (End-of-Work Protocol).

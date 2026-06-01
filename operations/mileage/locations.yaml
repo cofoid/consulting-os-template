@@ -1,0 +1,46 @@
+# Mileage Tracker — Locations & Distance Cache
+# Addresses and precomputed driving distances for business mileage tracking.
+# See MILEAGE.md for data model and workflow documentation.
+#
+# The entries below are PLACEHOLDER EXAMPLES showing the structure. Replace them
+# with your own home, client, and recurring locations. Distances are one-way miles,
+# cached after lookup so they aren't recomputed every run.
+
+home:
+  label: "Home"
+  address: "123 Example St, City, ST 00000"
+
+clients:
+  client-a:
+    label: "Client A / Main Office"
+    address: "100 Business Blvd, City, ST 00000"
+  client-b:
+    label: "Client B"
+    address: ""   # address optional; fill in when known
+
+other:
+  airport:
+    label: "Airport"
+    address: "1 Terminal Dr, City, ST 00000"
+  coworking:
+    label: "Coworking Space"
+    address: "200 Commerce Way, City, ST 00000"
+  # Add recurring non-client locations as needed
+
+# Locations where mileage is NOT deductible.
+# Events at these locations are auto-skipped with a note.
+exclusions:
+  # Example: a W-2 employer site where commuting mileage isn't deductible
+  # employer-site:
+  #   reason: "W-2 employment — commuting mileage not deductible"
+
+# One-way driving distances in miles
+# Format: "origin_id -> destination_id": miles
+# Populated via /distance-lookup skill (ORS API) with {user}'s validation, then cached.
+# Reverse direction assumed to be the same distance unless noted otherwise.
+# API key available as $ORS_API_KEY env var (set in .claude/settings.local.json).
+distances:
+  "home -> client-a": 0.0
+  "home -> client-b": 0.0
+  "home -> airport": 0.0
+  "home -> coworking": 0.0

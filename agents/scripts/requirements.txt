@@ -1,0 +1,53 @@
+# Pinned dependencies for agents/scripts/.venv — the single shared venv.
+# See reference/python-conventions.md for rules. Pin style:
+#   ML libs with API surface risk → == exact pin
+#   Core libs with stable APIs    → ~= minor-pin (patch updates flow in)
+#   Small single-purpose libs     → ~= minor-pin
+#
+# Bump procedure: edit one pin, pip install -r, run primary caller, commit.
+# Never `pip install X` without a corresponding update here.
+
+# ─────────────────────────────────────────────────────────────────────────
+# Bundled scripts — needed to run the sync/CRM helpers that ship in this repo.
+# This is the only block you need for the scripts included in the template.
+# ─────────────────────────────────────────────────────────────────────────
+
+# Google workspace — used by sync_calendar / sync_sent_mail / sync_received_mail
+# / sync_inbox / get_inbox_message. Stable APIs, minor-pin.
+google-api-python-client~=2.193
+google-auth~=2.49
+
+# Credential storage — the sync scripts read OAuth creds from the OS keyring.
+keyring~=25.7
+
+# HTTP client — used by sync_granola_transcripts.py
+requests~=2.32
+
+# YAML config — used by triage_preflight.py (reads operations/triage-exclusions.yaml)
+PyYAML~=6.0
+
+# ─────────────────────────────────────────────────────────────────────────
+# Non-bundled skills — only needed if you ADD the document/visual skills that
+# this OS references but does NOT ship (/docx-to-markdown, /pdf-to-markdown,
+# /diagram, /pptx). Skip this whole block if you only run the bundled scripts;
+# these are heavy (ML models, a browser binary) and unnecessary otherwise.
+# ─────────────────────────────────────────────────────────────────────────
+
+# Document conversion (docx-to-markdown / pdf-to-markdown skills)
+mammoth~=1.12
+python-docx~=1.2
+pymupdf4llm~=1.27
+pypdf~=6.9
+
+# Browser automation (/diagram renders Excalidraw to PNG).
+# After install: run `agents/scripts/.venv/bin/playwright install chromium`
+# to download the browser binary. Not included in pip install.
+playwright~=1.58
+
+# ML-powered PDF extraction — exact pin due to API-surface volatility
+# (earlier minors shipped an incompatible PdfConverter signature; pin exactly
+# and test the /pdf-to-markdown skill before bumping).
+marker-pdf==1.10.2
+
+# PPTX extraction — used by the /pptx skill QA step
+markitdown[pptx]~=0.1

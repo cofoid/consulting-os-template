@@ -1,0 +1,1 @@
+{"_schema": "failure", "_version": "1.2", "_description": "What went wrong, root cause analysis, and prevention measures. Append new entries as failures are identified and analyzed.", "_required": ["id", "date", "what_happened", "root_cause", "impact", "prevention", "lessons_learned", "status"], "_optional": []}

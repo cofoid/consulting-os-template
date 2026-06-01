@@ -1,0 +1,1 @@
+{"_schema": "experience", "_version": "1.2", "_description": "Key moments with emotional weight and lasting lessons. Append new entries as experiences are worth recording.", "_required": ["id", "date", "description", "emotional_weight", "lesson", "connects_to", "tags"], "_optional": []}

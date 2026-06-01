@@ -1,0 +1,1 @@
+{"_schema": "idea", "_version": "1.0", "_description": "Append-only idea capture for content. Archive with status=archived rather than deleting.", "_required": ["id", "title", "date"], "_optional": ["note", "tags", "status"]}

@@ -1,0 +1,1 @@
+{"_schema": "metric", "_version": "1.0", "_description": "Business and engagement metrics. Append-only; one data point per line.", "_required": ["date", "metric_name", "value"], "_optional": ["context"]}

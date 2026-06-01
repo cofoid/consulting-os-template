@@ -1,0 +1,1 @@
+{"_schema": "meeting", "_version": "1.0", "_description": "Meeting records with attendees, decisions, and action items. Append-only; one record per meeting, deduped by granola_id.", "_required": ["id", "date", "topic", "attendees"], "_optional": ["summary", "key_topics", "decisions", "action_items", "granola_id", "client"]}

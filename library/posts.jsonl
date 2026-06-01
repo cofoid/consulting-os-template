@@ -1,0 +1,1 @@
+{"_schema": "post", "_version": "1.0", "_description": "Append-only log of published content. One line per published piece. Archive with status=archived rather than deleting.", "_required": ["id", "title", "platform", "published_date", "path"], "_optional": ["url", "idea_id", "tags", "status"]}

@@ -1,0 +1,80 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/*.code-snippets
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office generated files
+*.docx
+*.xlsx
+*.pptx
+*.pdf
+
+# PDF-to-markdown extracted images
+*_images/
+
+# Environment and secrets
+.env
+.env.local
+.secrets/
+.claude/settings.local.json
+
+# Derived databases and caches (rebuilt from JSONL / API)
+agents/.db-stale
+network/crm.db
+network/crm.db-shm
+network/crm.db-wal
+operations/upcoming-events.jsonl
+operations/sent-messages.jsonl
+operations/received-messages.jsonl
+operations/granola-cache.jsonl
+operations/expense-review-queue.jsonl
+operations/inbox-cache.jsonl
+operations/inbox-cache.jsonl.bak
+operations/.inbox-sync-state.json
+operations/.granola-stage.json
+
+# Friction screenshots (transient evidence — catalog markdown is the durable artifact)
+knowledge/friction/*.png
+
+# One-shot staging (true-up scratch space)
+operations/staging/
+.agents/scratch/
+
+# Archived meeting-ingestion staging dirs (hidden after ingestion completes)
+operations/.meeting-extractions-*/
+
+# Client-scoped Claude memory (persist across machines)
+!clients/*/.claude/
+!clients/*/.claude/memory/
+!clients/*/.claude/memory/**
+
+# Client workspace symlinks (point to sibling directories outside this repo)
+clients/*/workspace
+
+# Active bundle context marker (session-only)
+.claude/active-context.md
+
+# Task output
+tasks/
+
+# Email drafts (ephemeral)
+email-drafts/
+
+# Reference directory: track checklists + authored reference docs, ignore cloned repos
+reference/*
+!reference/checklists/
+!reference/context-aware-skills.md
+!reference/python-conventions.md

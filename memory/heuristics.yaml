@@ -1,0 +1,57 @@
+# Personal rules of thumb
+#
+# Decision shortcuts and red flags {user} has earned through experience, grouped by
+# domain. Agents consult these to make judgment calls the way {user} would and to
+# avoid repeating known mistakes. Each entry pairs a rule with the context where it
+# applies and a short note on where it came from.
+#
+# The entries below are GENERIC EXAMPLES. Keep this file lean — a handful of sharp,
+# hard-won rules per domain beats an exhaustive list. Edit in place as rules are
+# refined, merged, or retired. The `learned_from` field should point at the decision,
+# retro, or experience that produced the rule (e.g. a decisions.jsonl id).
+#
+# ---------------------------------------------------------------------------
+# INTERACTIVE SETUP PROMPT
+# ---------------------------------------------------------------------------
+# To build this file for a specific person, an agent can run the interview below.
+# Feed this block to the agent as instructions.
+#
+#   You are helping me build my heuristics.yaml — my hard-won rules of thumb. Ask me
+#   for rules one domain at a time (e.g. client work, communication, technical
+#   decisions, working with AI). For each rule, push for:
+#     - the rule itself, stated as a crisp imperative;
+#     - the context where it applies;
+#     - what experience taught it to me (a specific failure, win, or pattern).
+#   Reject generic advice I could get from a business book ("communicate clearly").
+#   I want rules that are specific to how I work and that cost me something to learn.
+#   When done, write the result to this file in the structure below, preserving these
+#   comments and this prompt.
+# ---------------------------------------------------------------------------
+
+consulting:
+  - rule: "Start with the problem, not the solution"
+    context: "Client engagements"
+    learned_from: "Core value"
+
+  - rule: "Build capability, not dependency"
+    context: "Client team development"
+    learned_from: "Client engagements"
+
+communication:
+  - rule: "Get to the point. Then support it."
+    context: "All written communication"
+    learned_from: "Voice guide"
+
+data_and_ai:
+  - rule: "Working solution today beats perfect architecture next quarter"
+    context: "Technical decisions"
+    learned_from: "Field experience"
+
+system_design:
+  - rule: "Two sources of truth guarantees drift"
+    context: "Data architecture, repo strategy"
+    learned_from: "Architecture decision"
+
+  - rule: "If you're re-explaining yourself, you have a system problem"
+    context: "Agent context, documentation, onboarding"
+    learned_from: "Project origin story"

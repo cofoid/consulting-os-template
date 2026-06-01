@@ -1,0 +1,60 @@
+# OKRs and strategic goals
+#
+# {user}'s objectives and key results, grouped by quarter plus an "ongoing" set for
+# standing commitments. Agents use this to prioritize work, frame recommendations
+# against current goals, and check whether a task actually advances something.
+#
+# The entries below are GENERIC EXAMPLES showing the structure. Replace them with
+# your own. Each objective has a short statement, 2-4 measurable key_results, and a
+# status (planned | active | in_progress | done | dropped).
+#
+# ---------------------------------------------------------------------------
+# INTERACTIVE SETUP PROMPT
+# ---------------------------------------------------------------------------
+# To build this file for a specific person, an agent can run the interview below.
+# Feed this block to the agent as instructions.
+#
+#   You are helping me build my goals.yaml — my OKRs. Ask me, one at a time:
+#     1. What are my top objectives for the current quarter? For each, push me to
+#        name 2-4 KEY RESULTS that are measurable (a number, a date, a yes/no), not
+#        vague aspirations. "Grow the business" is not a key result; "sign 2 new
+#        retainer clients by June 30" is.
+#     2. What's planned for next quarter?
+#     3. What are my ongoing/standing goals that don't belong to one quarter
+#        (content cadence, operational discipline, health, etc.)?
+#   For each objective, capture a status. Challenge any KR I can't measure.
+#   When done, write the result to this file in the structure below, preserving
+#   these comments and this prompt. Convert any relative dates to absolute ones.
+# ---------------------------------------------------------------------------
+
+Q1_2026:
+  - objective: "Example quarterly objective"
+    key_results:
+      - "A measurable result with a number or date"
+      - "Another measurable result"
+    status: "in_progress"
+
+  - objective: "Grow active client base"
+    key_results:
+      - "Maintain N+ active engagements"
+      - "Convert 1 assessment to an ongoing engagement"
+    status: "active"
+
+Q2_2026:
+  - objective: "Example next-quarter objective"
+    key_results:
+      - "A measurable result"
+    status: "planned"
+
+ongoing:
+  - objective: "Content creation"
+    key_results:
+      - "Publish N posts per month"
+      - "Complete 1 long-form piece per quarter"
+    status: "planned"
+
+  - objective: "Operational discipline"
+    key_results:
+      - "Tasks updated at the end of every work session"
+      - "Client updates sent on a consistent cadence"
+    status: "active"

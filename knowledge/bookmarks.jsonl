@@ -1,0 +1,1 @@
+{"_schema": "bookmark", "_version": "1.0", "_description": "Saved resources with tags and notes. Append-only; archive with status=archived rather than deleting.", "_required": ["url", "title", "date"], "_optional": ["tags", "notes", "source", "status"]}

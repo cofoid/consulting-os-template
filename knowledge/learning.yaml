@@ -1,0 +1,46 @@
+# Skills and learning goals
+#
+# What {user} is actively learning, has completed, and wants to develop. Agents use
+# this to suggest relevant resources, connect new material to existing goals, and
+# frame recommendations around where {user} is heading.
+#
+# The entries below are GENERIC EXAMPLES showing the shape of each section. Replace
+# them with your own. Keep it lean — a handful of active tracks and target skills is
+# plenty.
+#
+# ---------------------------------------------------------------------------
+# INTERACTIVE SETUP PROMPT
+# ---------------------------------------------------------------------------
+# To build this file for a specific person, an agent can run the interview below.
+# Feed this block to the agent as instructions.
+#
+#   You are helping me build my learning.yaml — the file that tracks what I'm
+#   learning and where I'm trying to grow. Ask me, one at a time:
+#     1. What am I actively learning right now? For each: the topic, how serious it
+#        is (active vs. casual), what resources I'm using, and why it matters to me.
+#     2. What have I recently completed — courses, certifications, books that stuck?
+#     3. What skills am I deliberately trying to build over the next year?
+#   Keep my answers concrete (name the actual resource, not "various articles").
+#   When done, write the result to this file in the structure below, preserving
+#   these comments and this prompt.
+# ---------------------------------------------------------------------------
+
+current_tracks:
+  - topic: "Example: a subject you're actively studying"
+    status: "active"
+    resources:
+      - "Name the specific book, course, or reference you're using"
+    notes: "Why this matters to you, or how you're applying it"
+
+  - topic: "Example: a skill you're developing through practice"
+    status: "active"
+    resources: []
+    notes: "What you're building or doing to develop it"
+
+completed:
+  - topic: "Example: a certification or course you've finished"
+    completed_date: "YYYY"
+
+target_skills:
+  - "Example: a capability you want to develop"
+  - "Example: another growth area"
